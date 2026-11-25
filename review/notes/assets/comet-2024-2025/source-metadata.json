@@ -1,0 +1,146 @@
+{
+  "sources": [
+    {
+      "source_id": "P1",
+      "author": "Chonglin Zhang",
+      "year": 2024,
+      "title": "Comet: Development of an Unstructured Mesh Direct Simulation Monte Carlo Code on GPUs",
+      "doi": "10.2514/6.2024-3951",
+      "original_file": "zhang-2024.pdf",
+      "pdf_pages": 12,
+      "sha256": "c24a076da036b991d368b6388fe7064c1c020a418e14efffc949c41c693168f4"
+    },
+    {
+      "source_id": "P2",
+      "author": "Chonglin Zhang",
+      "year": 2025,
+      "title": "Comet-3D: GPU-accelerated Three-Dimensional Direct Simulation Monte Carlo Code Using Unstructured Mesh",
+      "doi": "10.2514/6.2025-1532",
+      "original_file": "zhang-2025-comet-3d-gpu-accelerated-three-dimensional-direct-simulation-monte-carlo-code-using-unstructured-mesh.pdf",
+      "pdf_pages": 19,
+      "sha256": "d542393f13647e5328e8ee5e5abf98d28c8a11bc254eafa8af4ae7cd1df294d8"
+    }
+  ],
+  "figures": [
+    {
+      "id": "P11_F01",
+      "figure": "Fig.1｜PICpart核心与buffer网格",
+      "pdf_page": 3,
+      "crop_normalized": [
+        0.12,
+        0.09,
+        0.9,
+        0.46
+      ],
+      "file": "picpart.png",
+      "source": "P1"
+    },
+    {
+      "id": "P11_F02",
+      "figure": "Listing 1｜element、pid和mask分别是什么",
+      "pdf_page": 4,
+      "crop_normalized": [
+        0.1,
+        0.187,
+        0.9,
+        0.415
+      ],
+      "file": "movement-listing.png",
+      "source": "P1"
+    },
+    {
+      "id": "P11_F03",
+      "figure": "Listing 2续｜格内候选对顺序执行、随机状态归还",
+      "pdf_page": 7,
+      "crop_normalized": [
+        0.11,
+        0.02,
+        0.89,
+        0.83
+      ],
+      "file": "collision-listing.png",
+      "source": "P1"
+    },
+    {
+      "id": "P11_F04",
+      "figure": "Fig.10｜固定空间网格下的group弱扩展",
+      "pdf_page": 11,
+      "crop_normalized": [
+        0.12,
+        0.08,
+        0.89,
+        0.4
+      ],
+      "file": "weak-scaling.png",
+      "source": "P1"
+    },
+    {
+      "id": "P12_F02",
+      "figure": "Fig.15｜强扩展从4卡起，理想线按GPU数画",
+      "pdf_page": 15,
+      "crop_normalized": [
+        0.11,
+        0.195,
+        0.91,
+        0.49
+      ],
+      "file": "strong-scaling-2d-3d.png",
+      "source": "P2"
+    },
+    {
+      "id": "P12_F03",
+      "figure": "Figs.18–19｜Roofline和内存吞吐不是显存容量图",
+      "pdf_page": 17,
+      "crop_normalized": [
+        0.26,
+        0.085,
+        0.77,
+        0.51
+      ],
+      "file": "profiling-roofline-memory.png",
+      "source": "P2"
+    },
+    {
+      "id": "P12_F04",
+      "figure": "Fig.16｜一步DSMC中的操作时间线",
+      "pdf_page": 16,
+      "crop_normalized": [
+        0.11,
+        0.08,
+        0.91,
+        0.45
+      ],
+      "file": "profiling-timeline.png",
+      "source": "P2"
+    },
+    {
+      "id": "P2_WEAK",
+      "figure": "Fig.14: 3D Orion weak scaling",
+      "pdf_page": 14,
+      "crop_normalized": [
+        0.115,
+        0.425,
+        0.89,
+        0.744
+      ],
+      "file": "weak-scaling-3d.png",
+      "source": "P2"
+    },
+    {
+      "id": "P2_THROUGHPUT",
+      "figure": "Fig.17: inelastic collision kernel throughput",
+      "pdf_page": 16,
+      "crop_normalized": [
+        0.235,
+        0.455,
+        0.77,
+        0.731
+      ],
+      "file": "profiling-throughput.png",
+      "source": "P2"
+    }
+  ],
+  "page_convention": "PDF sequential pages, starting at 1",
+  "prepared": "2026-11-17",
+  "file_paths_relative_to": "directory containing this metadata file"
+}

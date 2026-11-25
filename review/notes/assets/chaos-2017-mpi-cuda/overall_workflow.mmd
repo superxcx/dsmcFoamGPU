@@ -1,0 +1,37 @@
+flowchart TD
+    A([开始]) --> B["CPU：读取边界条件、气体参数与固体表面几何<br/>初始化粒子，并向 GPU 传入相关参数"]
+    B --> C["CPU：将空间组织为一个或多个立方体根<br/>并行构建自适应八叉树森林"]
+    C --> D["CPU：按 Morton 顺序存储实际叶节点<br/>建立定位表与叶节点所属处理器信息"]
+    D --> E["CPU：估计叶节点工作量并加权分区<br/>分配叶节点与粒子，向 GPU 传入所需数据"]
+    E --> F["GPU：估计被固体切割叶节点的气体体积<br/>在建树或重建时处理"]
+    F --> G
+
+        G["移动粒子并处理气固作用与外边界<br/>主要按粒子并行；按是否撞壁分组以减少分歧"]
+        H["根据新坐标定位<br/>根 ID → Morton 编码 → 定位表 → 实际叶节点 ID"]
+        I{"有粒子进入<br/>其他 GPU 的分区？"}
+        J["GPU A → CPU A<br/>CPU A 通过 MPI 与 CPU B 通信<br/>CPU B → GPU B"]
+        K["按叶节点 ID 排序粒子<br/>更新各节点的粒子起始下标与数量"]
+        L["粒子间概率碰撞<br/>一个线程处理一个叶节点内的碰撞工作"]
+        G --> H --> I
+        I -- 有 --> J --> K
+        I -- 无 --> K
+        K --> L
+    L --> M{"已达到稳态<br/>并进入采样阶段？"}
+    M -- 否 --> N{"到达树重建时刻？"}
+    N -- 否 --> G
+    N -- 是 --> R["CPU：重建树、定位表与分区<br/>GPU：更新数据并重新估计气体体积"]
+    R --> G
+    M -- 是 --> S["GPU：在最终树上累计宏观量<br/>一个线程采样一个叶节点"]
+    S --> T{"采样量足够？"}
+    T -- 否 --> G
+    T -- 是 --> U["汇总与输出<br/>密度、速度、温度、热流及渗透率等"]
+    U --> V([结束])
+
+    classDef host fill:#eaf2ff,stroke:#4779b8,color:#172b4d;
+    classDef device fill:#e8f5e9,stroke:#4c956c,color:#173d28;
+    classDef decision fill:#fff4d6,stroke:#c7962c,color:#57400a;
+    classDef communication fill:#f2eafe,stroke:#9467bd,color:#43265e;
+    class B,C,D,E,R,U host;
+    class F,G,H,K,L,S device;
+    class I,M,N,T decision;
+    class J communication;

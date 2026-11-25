@@ -1,0 +1,5 @@
+particles,particles_per_cell,number_density_m3,runtime_ms,simulation_steps,physical_time_s,simulation_cells
+131072,4,1.7e18,154107,200000,0.4,32768
+262144,8,3.5e18,271779,200000,0.4,32768
+557056,17,7.0e18,532126,200000,0.4,32768
+1048576,32,1.35e19,966121,200000,0.4,32768

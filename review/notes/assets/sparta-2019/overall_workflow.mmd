@@ -1,0 +1,27 @@
+flowchart TD
+    A["初始化分层网格、粒子与表面"] --> B["CPU / MPI：按单元权重执行 RCB"]
+    B --> C["建立 owned / ghost 单元、局部表面副本和邻居列表"]
+    C --> D["Create：按需从边界或表面生成粒子"]
+    D --> E["Move：按粒子并行追踪<br/>处理跨单元运动、壁碰撞与表面事件记录"]
+    E --> F["Communicate：交换粒子数量并发送粒子<br/>未完成者携带剩余运动信息"]
+    F --> G{"全部粒子已完成<br/>本时间步的平流？"}
+    G -- 否 --> H["接收进程继续追踪 active 粒子"]
+    H --> E
+    G -- 是 --> I["Sort：建立单元到粒子的索引<br/>按需进行粒子内存重排"]
+    I --> J["Collide：按自有单元并行<br/>执行气相碰撞与化学反应"]
+    J --> K["Stats：采样、累计与输出<br/>按需汇总表面统计"]
+    K --> L{"仿真结束？"}
+    L -- 是 --> M["输出结果"]
+    L -- 否 --> N{"触发网格自适应<br/>或负载重分区？"}
+    N -- 否 --> D
+    N -- 是 --> O["CPU：按需调整网格或 RCB 分区<br/>迁移数据并更新 ghost、几何与设备数据"]
+    O --> D
+
+    classDef setup fill:#edf2fb,stroke:#5277aa,color:#233853;
+    classDef compute fill:#eaf5f2,stroke:#408777,color:#204b42;
+    classDef comm fill:#f0edfa,stroke:#8871b0,color:#493a68;
+    classDef decision fill:#fff5df,stroke:#b89140,color:#604b23;
+    class A,B,C,O setup;
+    class D,E,H,I,J,K,M compute;
+    class F comm;
+    class G,L,N decision;

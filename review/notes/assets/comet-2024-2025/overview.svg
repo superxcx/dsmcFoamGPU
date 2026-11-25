@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="910" viewBox="0 0 1120 910" role="img">
+<title>Comet 2024：五个问题读懂论文</title>
+<rect width="1120" height="910" fill="#f5f8fa"/>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif} .body{font-size:18px;fill:#426075}</style>
+<text x="52" y="55" font-size="13" fill="#638298">DSMC · GPU / KNOWLEDGE BASE</text>
+<text x="52" y="98" font-size="29" font-weight="700" fill="#223f55">Comet 2024</text>
+<text x="52" y="135" class="body">让网格库、粒子库和并行库各司其职，实现非结构网格上的 GPU DSMC。</text>
+<text x="52" y="194" font-size="15" fill="#52758b">实现方式：C++＋Kokkos＋Omega_h＋PUMIPic＋MPI</text>
+<rect x="46" y="222" width="1028" height="104" rx="12" fill="white" stroke="#dce5eb"/>
+<circle cx="79" cy="253" r="16" fill="#edf3f7"/>
+<text x="79" y="259" text-anchor="middle" font-size="16" fill="#43728f">1</text>
+<text x="111" y="259" font-size="19" font-weight="700" fill="#284d66">任务怎么分</text>
+<text x="111" y="288" class="body">先划分空间，再用 group 分担同一区域的统计粒子；增加 GPU 不一定增加空间网格。</text>
+<text x="72" y="341" font-size="18" fill="#95aebb">↓</text>
+<rect x="46" y="343" width="1028" height="104" rx="12" fill="white" stroke="#dce5eb"/>
+<circle cx="79" cy="374" r="16" fill="#edf3f7"/>
+<text x="79" y="380" text-anchor="middle" font-size="16" fill="#43728f">2</text>
+<text x="111" y="380" font-size="19" font-weight="700" fill="#284d66">数据怎么存</text>
+<text x="111" y="409" class="body">网格由 Omega_h 管理，粒子由 PUMIPic 管理；实测主要用 SCS，每步重建关联。</text>
+<text x="72" y="462" font-size="18" fill="#95aebb">↓</text>
+<rect x="46" y="464" width="1028" height="104" rx="12" fill="white" stroke="#dce5eb"/>
+<circle cx="79" cy="495" r="16" fill="#edf3f7"/>
+<text x="79" y="501" text-anchor="middle" font-size="16" fill="#43728f">3</text>
+<text x="111" y="501" font-size="19" font-weight="700" fill="#284d66">GPU 怎么算</text>
+<text x="111" y="530" class="body">移动按粒子槽位执行，空槽跳过；选碰撞对与碰撞分开，格内碰撞仍顺序处理。</text>
+<text x="72" y="583" font-size="18" fill="#95aebb">↓</text>
+<rect x="46" y="585" width="1028" height="104" rx="12" fill="white" stroke="#dce5eb"/>
+<circle cx="79" cy="616" r="16" fill="#edf3f7"/>
+<text x="79" y="622" text-anchor="middle" font-size="16" fill="#43728f">4</text>
+<text x="111" y="622" font-size="19" font-weight="700" fill="#284d66">多卡怎么配合</text>
+<text x="111" y="651" class="body">移动后搜索新格，再迁移和重建；额外缓冲网格用存储换取更大的本地搜索范围。</text>
+<text x="72" y="704" font-size="18" fill="#95aebb">↓</text>
+<rect x="46" y="706" width="1028" height="104" rx="12" fill="white" stroke="#dce5eb"/>
+<circle cx="79" cy="737" r="16" fill="#edf3f7"/>
+<text x="79" y="743" text-anchor="middle" font-size="16" fill="#43728f">5</text>
+<text x="111" y="743" font-size="19" font-weight="700" fill="#284d66">性能怎么样</text>
+<text x="111" y="772" class="body">约 25 万三角格，16→1920 GPU；固定空间分区增加 group，末点时间约为起点的 1.17 倍。</text>
+<text x="52" y="862" font-size="14" fill="#7b909f">箭头表示阅读顺序。实际程序流程、原图和证据页码见对应逐篇文档。</text>
+<text x="52" y="887" font-size="12" fill="#8b9ca8">文献分析，未复跑作者源码；未报告的实现不作补填。</text>
+</svg>

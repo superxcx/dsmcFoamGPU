@@ -1,0 +1,292 @@
+{
+  "created_on": "2026-11-25",
+  "page_numbering": "one-based PDF page order",
+  "images": [
+    {
+      "image": "chaos2017_appendix_a_movement.png",
+      "source_id": "C17",
+      "source_pdf": "papers/Advanced parallelization strategies using hybrid MPI-CUDA octree DSMC method for modeling flow through porous media.pdf",
+      "source_sha256": "b32f665e07d28fc02331ca18043241c5977c4e5a629f43f67fb637c49b618873",
+      "doi": "10.1016/j.compfluid.2017.02.020",
+      "pdf_page_1based": 16,
+      "locator": "Appendix A",
+      "evidence_type": "original_code",
+      "crop_pdf_points": [
+        30,
+        58,
+        568,
+        505
+      ],
+      "pixel_size": [
+        1345,
+        1118
+      ],
+      "render_dpi": 180,
+      "edits": "Rectangular crop and rasterization only; no highlighting or content changes"
+    },
+    {
+      "image": "chaos2017_algorithm1_mapping.png",
+      "source_id": "C17",
+      "source_pdf": "papers/Advanced parallelization strategies using hybrid MPI-CUDA octree DSMC method for modeling flow through porous media.pdf",
+      "source_sha256": "b32f665e07d28fc02331ca18043241c5977c4e5a629f43f67fb637c49b618873",
+      "doi": "10.1016/j.compfluid.2017.02.020",
+      "pdf_page_1based": 6,
+      "locator": "Algorithm 1",
+      "evidence_type": "original_pseudocode",
+      "crop_pdf_points": [
+        39,
+        424,
+        301,
+        744
+      ],
+      "pixel_size": [
+        656,
+        800
+      ],
+      "render_dpi": 180,
+      "edits": "Rectangular crop and rasterization only; no highlighting or content changes"
+    },
+    {
+      "image": "chaos2017_collision_statement.png",
+      "source_id": "C17",
+      "source_pdf": "papers/Advanced parallelization strategies using hybrid MPI-CUDA octree DSMC method for modeling flow through porous media.pdf",
+      "source_sha256": "b32f665e07d28fc02331ca18043241c5977c4e5a629f43f67fb637c49b618873",
+      "doi": "10.1016/j.compfluid.2017.02.020",
+      "pdf_page_1based": 7,
+      "locator": "Section 2.4",
+      "evidence_type": "original_prose",
+      "crop_pdf_points": [
+        29,
+        375,
+        292,
+        522
+      ],
+      "pixel_size": [
+        658,
+        368
+      ],
+      "render_dpi": 180,
+      "edits": "Rectangular crop and rasterization only; no highlighting or content changes"
+    },
+    {
+      "image": "comet2024_listing1_movement.png",
+      "source_id": "P1",
+      "source_pdf": "papers/zhang-2024.pdf",
+      "source_sha256": "c24a076da036b991d368b6388fe7064c1c020a418e14efffc949c41c693168f4",
+      "doi": "10.2514/6.2024-3951",
+      "pdf_page_1based": 4,
+      "locator": "Listing 1 and preceding paragraph",
+      "evidence_type": "original_code_and_prose",
+      "crop_pdf_points": [
+        58,
+        73,
+        547,
+        333
+      ],
+      "pixel_size": [
+        1223,
+        651
+      ],
+      "render_dpi": 180,
+      "edits": "Rectangular crop and rasterization only; no highlighting or content changes"
+    },
+    {
+      "image": "comet2024_listing2_begin.png",
+      "source_id": "P1",
+      "source_pdf": "papers/zhang-2024.pdf",
+      "source_sha256": "c24a076da036b991d368b6388fe7064c1c020a418e14efffc949c41c693168f4",
+      "doi": "10.2514/6.2024-3951",
+      "pdf_page_1based": 6,
+      "locator": "Section III.D / Listing 2, lines 1-7",
+      "evidence_type": "original_code_and_prose",
+      "crop_pdf_points": [
+        58,
+        505,
+        547,
+        726
+      ],
+      "pixel_size": [
+        1223,
+        553
+      ],
+      "render_dpi": 180,
+      "edits": "Rectangular crop and rasterization only; no highlighting or content changes"
+    },
+    {
+      "image": "comet2024_listing2_continue.png",
+      "source_id": "P1",
+      "source_pdf": "papers/zhang-2024.pdf",
+      "source_sha256": "c24a076da036b991d368b6388fe7064c1c020a418e14efffc949c41c693168f4",
+      "doi": "10.2514/6.2024-3951",
+      "pdf_page_1based": 7,
+      "locator": "Listing 2, lines 8-62 and caption",
+      "evidence_type": "original_code",
+      "crop_pdf_points": [
+        58,
+        72,
+        547,
+        627
+      ],
+      "pixel_size": [
+        1223,
+        1388
+      ],
+      "render_dpi": 180,
+      "edits": "Rectangular crop and rasterization only; no highlighting or content changes"
+    },
+    {
+      "image": "gladkov2012_algorithm2_collision.png",
+      "source_id": "G12",
+      "source_pdf": "papers/Graphics_processing_unit_based_direct_simulation_Monte_Carlo.pdf",
+      "source_sha256": "fbe5148a40b37990d124de9bd44f08cef85918b5339148e55ca94072b89dd6d1",
+      "doi": "10.1177/0037549711418787",
+      "pdf_page_1based": 4,
+      "locator": "Algorithm 2",
+      "evidence_type": "original_pseudocode",
+      "crop_pdf_points": [
+        315,
+        65,
+        558,
+        328
+      ],
+      "pixel_size": [
+        608,
+        658
+      ],
+      "render_dpi": 180,
+      "edits": "Rectangular crop and rasterization only; no highlighting or content changes"
+    },
+    {
+      "image": "gladkov2012_movement_statement.png",
+      "source_id": "G12",
+      "source_pdf": "papers/Graphics_processing_unit_based_direct_simulation_Monte_Carlo.pdf",
+      "source_sha256": "fbe5148a40b37990d124de9bd44f08cef85918b5339148e55ca94072b89dd6d1",
+      "doi": "10.1177/0037549711418787",
+      "pdf_page_1based": 7,
+      "locator": "Section 5.5",
+      "evidence_type": "original_prose",
+      "crop_pdf_points": [
+        54,
+        157,
+        298,
+        250
+      ],
+      "pixel_size": [
+        610,
+        233
+      ],
+      "render_dpi": 180,
+      "edits": "Rectangular crop and rasterization only; no highlighting or content changes"
+    },
+    {
+      "image": "gladkov2012_collision_mapping.png",
+      "source_id": "G12",
+      "source_pdf": "papers/Graphics_processing_unit_based_direct_simulation_Monte_Carlo.pdf",
+      "source_sha256": "fbe5148a40b37990d124de9bd44f08cef85918b5339148e55ca94072b89dd6d1",
+      "doi": "10.1177/0037549711418787",
+      "pdf_page_1based": 10,
+      "locator": "Section 5.9 continued",
+      "evidence_type": "original_prose",
+      "crop_pdf_points": [
+        67,
+        176.5,
+        310,
+        287
+      ],
+      "pixel_size": [
+        608,
+        277
+      ],
+      "render_dpi": 180,
+      "edits": "Rectangular crop and rasterization only; no highlighting or content changes"
+    },
+    {
+      "image": "goldsworthy2014_cell_algorithm.png",
+      "source_id": "G14",
+      "source_pdf": "papers/A GPU–CUDA based direct simulation Monte Carlo algorithm for real gas.pdf",
+      "source_sha256": "8962cd0a6702ead41803de95c2387b9bc4d7ae158979ba47c025184f7ba92ff8",
+      "doi": "10.1016/j.compfluid.2014.01.033",
+      "pdf_page_1based": 3,
+      "locator": "Section 3 steps 1-4 / Figure 2",
+      "evidence_type": "original_algorithm_steps_and_figure",
+      "crop_pdf_points": [
+        29,
+        211,
+        557,
+        760
+      ],
+      "pixel_size": [
+        1321,
+        1373
+      ],
+      "render_dpi": 180,
+      "edits": "Rectangular crop and rasterization only; no highlighting or content changes"
+    },
+    {
+      "image": "goldsworthy2014_movement_step8.png",
+      "source_id": "G14",
+      "source_pdf": "papers/A GPU–CUDA based direct simulation Monte Carlo algorithm for real gas.pdf",
+      "source_sha256": "8962cd0a6702ead41803de95c2387b9bc4d7ae158979ba47c025184f7ba92ff8",
+      "doi": "10.1016/j.compfluid.2014.01.033",
+      "pdf_page_1based": 4,
+      "locator": "Section 3 steps 8-9",
+      "evidence_type": "original_algorithm_steps",
+      "crop_pdf_points": [
+        54,
+        411,
+        298,
+        508
+      ],
+      "pixel_size": [
+        610,
+        243
+      ],
+      "render_dpi": 180,
+      "edits": "Rectangular crop and rasterization only; no highlighting or content changes"
+    },
+    {
+      "image": "sparta2019_thread_mapping.png",
+      "source_id": "S19",
+      "source_pdf": "papers/Direct Simulation Monte Carlo on petaflop supercomputers and beyond.pdf",
+      "source_sha256": "3fced9af29b5fc00a7d42e457c844163ee65be8f7f4a5c16bc2dbe971e93730f",
+      "doi": "10.1063/1.5108534",
+      "pdf_page_1based": 13,
+      "locator": "Section 2.8",
+      "evidence_type": "original_prose",
+      "crop_pdf_points": [
+        60,
+        458.5,
+        537,
+        626.1
+      ],
+      "pixel_size": [
+        1193,
+        420
+      ],
+      "render_dpi": 180,
+      "edits": "Rectangular crop and rasterization only; no highlighting or content changes"
+    },
+    {
+      "image": "lo2014_thread_mapping.png",
+      "source_id": "L14",
+      "source_pdf": "papers/Development of parallel direct simulation Monte Carlo method.pdf",
+      "source_sha256": "a850d2fb0aa86d5dc54a6558e375177fa02abac394bb27f20055edf85b8d9cad",
+      "doi": "10.1016/j.compfluid.2014.06.003",
+      "pdf_page_1based": 2,
+      "locator": "Section 2.2",
+      "evidence_type": "original_prose",
+      "crop_pdf_points": [
+        308,
+        169,
+        567,
+        445
+      ],
+      "pixel_size": [
+        648,
+        691
+      ],
+      "render_dpi": 180,
+      "edits": "Rectangular crop and rasterization only; no highlighting or content changes"
+    }
+  ]
+}

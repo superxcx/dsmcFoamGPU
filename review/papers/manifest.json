@@ -1,0 +1,95 @@
+{
+  "checked_on": "2026-11-25",
+  "papers": [
+    {
+      "source_id": "G12",
+      "title_short": "Gladkov et al. (2012)",
+      "doi": "10.1177/0037549711418787",
+      "file": "Graphics_processing_unit_based_direct_simulation_Monte_Carlo.pdf",
+      "pdf_pages": 14,
+      "sha256": "fbe5148a40b37990d124de9bd44f08cef85918b5339148e55ca94072b89dd6d1",
+      "mapping_locations": "§5.1–5.2 pp.4–5；§5.4–5.10 pp.6–10"
+    },
+    {
+      "source_id": "G14",
+      "title_short": "Goldsworthy (2014)",
+      "doi": "10.1016/j.compfluid.2014.01.033",
+      "file": "A GPU–CUDA based direct simulation Monte Carlo algorithm for real gas.pdf",
+      "pdf_pages": 11,
+      "sha256": "8962cd0a6702ead41803de95c2387b9bc4d7ae158979ba47c025184f7ba92ff8",
+      "mapping_locations": "§2–3 pp.2–4；Fig.2 p.3；§5 pp.9–10"
+    },
+    {
+      "source_id": "L14",
+      "title_short": "Lo et al. (2014)",
+      "doi": "10.1016/j.compfluid.2014.06.003",
+      "file": "Development of parallel direct simulation Monte Carlo method.pdf",
+      "pdf_pages": 12,
+      "sha256": "a850d2fb0aa86d5dc54a6558e375177fa02abac394bb27f20055edf85b8d9cad",
+      "mapping_locations": "§2.2 p.2；§2.3 pp.2–3；Fig.2 p.4"
+    },
+    {
+      "source_id": "C15",
+      "title_short": "CHAOS / Jambunathan & Levin (2015)",
+      "doi": "10.2514/6.2015-3057",
+      "file": "A Hybrid CPU-GPU Parallel Octree Direct Simulation.pdf",
+      "pdf_pages": 18,
+      "sha256": "9818dba02b5024b4a55a904b58713174230f85f05628a705152643e565fc147a",
+      "mapping_locations": "§II.A–F pp.3–6"
+    },
+    {
+      "source_id": "C17",
+      "title_short": "CHAOS / Jambunathan & Levin (2017)",
+      "doi": "10.1016/j.compfluid.2017.02.020",
+      "file": "Advanced parallelization strategies using hybrid MPI-CUDA octree DSMC method for modeling flow through porous media.pdf",
+      "pdf_pages": 18,
+      "sha256": "b32f665e07d28fc02331ca18043241c5977c4e5a629f43f67fb637c49b618873",
+      "mapping_locations": "§2 pp.3–7；Appendices A/B pp.16–17"
+    },
+    {
+      "source_id": "C18",
+      "title_short": "CHAOS PIC–DSMC / Jambunathan & Levin (2018)",
+      "doi": "10.1016/j.jcp.2018.07.005",
+      "file": "An octree-based PIC-DSMC code for modeling of electron kinetic properties in a plasma plume using MPI-CUDA parallelization.pdf",
+      "pdf_pages": 34,
+      "sha256": "d615428fc4dd5be979f76d39dd84f4fa7aab50257d9f91c30e5675035680ce48",
+      "mapping_locations": "§2 pp.3–9；Algorithm 1 p.9；Appendices A/B pp.31–32"
+    },
+    {
+      "source_id": "S19",
+      "title_short": "SPARTA / Plimpton et al. (2019)",
+      "doi": "10.1063/1.5108534",
+      "file": "Direct Simulation Monte Carlo on petaflop supercomputers and beyond.pdf",
+      "pdf_pages": 27,
+      "sha256": "3fced9af29b5fc00a7d42e457c844163ee65be8f7f4a5c16bc2dbe971e93730f",
+      "mapping_locations": "§2 pp.3–4；§2.8 pp.13–14"
+    },
+    {
+      "source_id": "L22",
+      "title_short": "Li et al. (2022)",
+      "doi": "10.1145/3560442.3560443",
+      "file": "Massively parallel acceleration of unstructured DSMCcomputing.pdf",
+      "pdf_pages": 6,
+      "sha256": "e24ba88e25fefd7fc55ce0f6e43151f47ce1d20a90b08d831f554e8ef842e1e2",
+      "mapping_locations": "§2.2.2 p.3；§3.2.3 pp.3–4"
+    },
+    {
+      "source_id": "P1",
+      "title_short": "Comet / Zhang (2024)",
+      "doi": "10.2514/6.2024-3951",
+      "file": "zhang-2024.pdf",
+      "pdf_pages": 12,
+      "sha256": "c24a076da036b991d368b6388fe7064c1c020a418e14efffc949c41c693168f4",
+      "mapping_locations": "pp.2–4；Listing 1 p.4；Listing 2 pp.6–7"
+    },
+    {
+      "source_id": "P2",
+      "title_short": "Comet-3D / Zhang (2025)",
+      "doi": "10.2514/6.2025-1532",
+      "file": "zhang-2025-comet-3d-gpu-accelerated-three-dimensional-direct-simulation-monte-carlo-code-using-unstructured-mesh.pdf",
+      "pdf_pages": 19,
+      "sha256": "d542393f13647e5328e8ee5e5abf98d28c8a11bc254eafa8af4ae7cd1df294d8",
+      "mapping_locations": "p.1；§II pp.2–4；§IV.C pp.15–17"
+    }
+  ]
+}

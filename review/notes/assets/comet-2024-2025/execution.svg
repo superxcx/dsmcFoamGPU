@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="220" viewBox="0 0 1180 220" role="img">
+<title>Comet-2D 一步计算的主要依赖关系</title>
+<desc>移动、邻接搜索、按需跨进程迁移、SCS重建、选碰撞对、执行碰撞。读写关系据论文重建。</desc>
+<rect width="1180" height="220" rx="15" fill="#f6f9fb"/>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif}</style>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#8ba5b6"/></marker></defs>
+<text x="26" y="34" font-size="15" fill="#54758b">一条主线：粒子的新位置决定新归属，更新数据组织后再进行碰撞</text>
+<rect x="26" y="62" width="166" height="95" rx="10" fill="#eaf3f7" stroke="#d1e0e9"/>
+<text x="109" y="96" text-anchor="middle" font-size="18" font-weight="700" fill="#284d66">粒子移动</text>
+<text x="109" y="129" text-anchor="middle" font-size="14" fill="#5c788c">更新粒子状态</text>
+<path d="M195 109H213" fill="none" stroke="#8ba5b6" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="218" y="62" width="166" height="95" rx="10" fill="#eaf3f7" stroke="#d1e0e9"/>
+<text x="301" y="96" text-anchor="middle" font-size="18" font-weight="700" fill="#284d66">邻接搜索</text>
+<text x="301" y="129" text-anchor="middle" font-size="14" fill="#5c788c">找到新单元</text>
+<path d="M387 109H405" fill="none" stroke="#8ba5b6" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="410" y="62" width="166" height="95" rx="10" fill="#f9f0de" stroke="#d1e0e9"/>
+<text x="493" y="96" text-anchor="middle" font-size="18" font-weight="700" fill="#284d66">按需迁移</text>
+<text x="493" y="129" text-anchor="middle" font-size="14" fill="#5c788c">到正确进程</text>
+<path d="M579 109H597" fill="none" stroke="#8ba5b6" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="602" y="62" width="166" height="95" rx="10" fill="#eaf3f7" stroke="#d1e0e9"/>
+<text x="685" y="96" text-anchor="middle" font-size="18" font-weight="700" fill="#284d66">SCS rebuild</text>
+<text x="685" y="129" text-anchor="middle" font-size="14" fill="#5c788c">更新格粒子关联</text>
+<path d="M771 109H789" fill="none" stroke="#8ba5b6" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="794" y="62" width="166" height="95" rx="10" fill="#eaf3f7" stroke="#d1e0e9"/>
+<text x="877" y="96" text-anchor="middle" font-size="18" font-weight="700" fill="#284d66">选择候选对</text>
+<text x="877" y="129" text-anchor="middle" font-size="14" fill="#5c788c">独立函数选对</text>
+<path d="M963 109H981" fill="none" stroke="#8ba5b6" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="986" y="62" width="166" height="95" rx="10" fill="#eaf3f7" stroke="#d1e0e9"/>
+<text x="1069" y="96" text-anchor="middle" font-size="18" font-weight="700" fill="#284d66">执行碰撞</text>
+<text x="1069" y="129" text-anchor="middle" font-size="14" fill="#5c788c">格内顺序处理</text>
+<text x="26" y="194" font-size="13" fill="#6b8395">阶段依赖示意 · 据 2024 论文 PDF p.3、6–7 重建 · 完整调用顺序及条件分支未全部披露</text>
+</svg>

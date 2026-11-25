@@ -1,0 +1,46 @@
+{
+  "source_title": "Direct simulation Monte Carlo on petaflop supercomputers and beyond",
+  "doi": "https://doi.org/10.1063/1.5108534",
+  "source_pdf_sha256": "3fced9af29b5fc00a7d42e457c844163ee65be8f7f4a5c16bc2dbe971e93730f",
+  "source_version": "27-page supplied author manuscript, SAND2019-9819J",
+  "crops": [
+    {
+      "file": "paper_fig05_single_device.png",
+      "pdf_page": 15,
+      "crop_pdf_points": [
+        110,
+        108,
+        480,
+        392
+      ],
+      "render_scale": 3
+    },
+    {
+      "file": "paper_fig06_strong_scaling.png",
+      "pdf_page": 16,
+      "crop_pdf_points": [
+        82,
+        109,
+        511,
+        454
+      ],
+      "render_scale": 3
+    }
+  ],
+  "image_changes": "Crop and uniform rendering only; no recoloring or contrast adjustment.",
+  "digitization": {
+    "figure": 5,
+    "x_min_px": 210,
+    "x_max_px": 1047,
+    "y_zero_px": 723,
+    "y_700_px": 43,
+    "rounding_million_steps_per_s": 5,
+    "counts": {
+      "Haswell": 13,
+      "KNL": 13,
+      "V100": 11
+    },
+    "omissions": "None. V100 has no plotted data at 64M and 128M in the source.",
+    "uncertainty": "Image-derived approximation; no replicate data or timing error bars supplied."
+  }
+}

@@ -1,0 +1,5 @@
+﻿case_id,case_zh,single_gpu_vs_serial_cpu,eight_gpu_vs_single_gpu,eight_gpu_vs_serial_cpu,eight_gpu_cpu_value_status,efficiency_percent_derived,paper_section,pdf_page
+heat_bath_single_sphere,热浴 · 单球,13,4.8,63,reported_approx,60,III.A.1,7
+heat_bath_fractal,热浴 · 球形聚集体,11.5,6,69,reported_approx,75,III.A.2,8
+mach_1_92_single_sphere,Mach 1.92 · 单球,30,3,90,reported_approx,37.5,III.B.1,8
+mach_1_92_fractal,Mach 1.92 · 球形聚集体,18,4.5,81,derived_18_times_4.5,56.25,III.B.2,9

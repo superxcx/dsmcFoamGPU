@@ -1,0 +1,65 @@
+﻿record_id,implementation,source_id,case,metric,value,value_high,unit,evidence,gpu,gpu_count,baseline_gpu_count,baseline,cells,particles,steps,source_location,notes
+G12-peak,Gladkov 2012,G12,正文最高加速配置,cpu_speedup,65,,x,reported,Tesla C2050,1,,Core i7; serial Bird DSMC3; single precision,73728,368640,200000,section 6,约数；正文网格73728与Table 1维度乘积69120冲突；相关加速图表在已有源文件中缺失
+G12-time-1,Gladkov 2012,G12,复杂几何,runtime,154.107,,s,reported,Tesla C2050,1,,,32768,131072,200000,Table 2,不同粒子数伴随数密度变化；不是65倍加速对应的配对实验
+G12-throughput-1,Gladkov 2012,G12,复杂几何,throughput,170.105,,million_particle_steps_per_s,derived,Tesla C2050,1,,,32768,131072,200000,Table 2,N*steps/T；T=154.107s；总时间分摊
+G12-time-2,Gladkov 2012,G12,复杂几何,runtime,271.779,,s,reported,Tesla C2050,1,,,32768,262144,200000,Table 2,不同粒子数伴随数密度变化；不是65倍加速对应的配对实验
+G12-throughput-2,Gladkov 2012,G12,复杂几何,throughput,192.91,,million_particle_steps_per_s,derived,Tesla C2050,1,,,32768,262144,200000,Table 2,N*steps/T；T=271.779s；总时间分摊
+G12-time-3,Gladkov 2012,G12,复杂几何,runtime,532.126,,s,reported,Tesla C2050,1,,,32768,557056,200000,Table 2,不同粒子数伴随数密度变化；不是65倍加速对应的配对实验
+G12-throughput-3,Gladkov 2012,G12,复杂几何,throughput,209.37,,million_particle_steps_per_s,derived,Tesla C2050,1,,,32768,557056,200000,Table 2,N*steps/T；T=532.126s；总时间分摊
+G12-time-4,Gladkov 2012,G12,复杂几何,runtime,966.121,,s,reported,Tesla C2050,1,,,32768,1048576,200000,Table 2,不同粒子数伴随数密度变化；不是65倍加速对应的配对实验
+G12-throughput-4,Gladkov 2012,G12,复杂几何,throughput,217.069,,million_particle_steps_per_s,derived,Tesla C2050,1,,,32768,1048576,200000,Table 2,N*steps/T；T=966.121s；总时间分摊
+G14-missing,Goldsworthy 2014,G14,单卡基准,runtime,,,,not_available,,1,,,,,,现有算法笔记,完整性能表和全域规模待补；局部120粒子不是全域粒子数
+L14-1-M2070-runtime,Lo 2014,L14,方腔 Case 1,runtime,1088.7,,s,reported,M2070,1,,Intel Xeon X5670; single CPU core,,10000000,5000,Table 1; printed p.118 / PDF p.5,速度测试未使用cut-cell；数值直接转录原表
+L14-1-M2070-cpu_speedup,Lo 2014,L14,方腔 Case 1,cpu_speedup,13.02,,x,reported,M2070,1,,Intel Xeon X5670; single CPU core,,10000000,5000,Table 1; printed p.118 / PDF p.5,速度测试未使用cut-cell；数值直接转录原表
+L14-1-GTX590-runtime,Lo 2014,L14,方腔 Case 1,runtime,736.6,,s,reported,GTX590,1,,Intel Xeon X5670; single CPU core,,10000000,5000,Table 1; printed p.118 / PDF p.5,速度测试未使用cut-cell；数值直接转录原表
+L14-1-GTX590-cpu_speedup,Lo 2014,L14,方腔 Case 1,cpu_speedup,19.24,,x,reported,GTX590,1,,Intel Xeon X5670; single CPU core,,10000000,5000,Table 1; printed p.118 / PDF p.5,速度测试未使用cut-cell；数值直接转录原表
+L14-1-K20-runtime,Lo 2014,L14,方腔 Case 1,runtime,477.7,,s,reported,K20,1,,Intel Xeon X5670; single CPU core,,10000000,5000,Table 1; printed p.118 / PDF p.5,速度测试未使用cut-cell；数值直接转录原表
+L14-1-K20-cpu_speedup,Lo 2014,L14,方腔 Case 1,cpu_speedup,29.67,,x,reported,K20,1,,Intel Xeon X5670; single CPU core,,10000000,5000,Table 1; printed p.118 / PDF p.5,速度测试未使用cut-cell；数值直接转录原表
+L14-2-M2070-runtime,Lo 2014,L14,方腔 Case 2,runtime,3520.4,,s,reported,M2070,1,,Intel Xeon X5670; single CPU core,,30000000,5000,Table 1; printed p.118 / PDF p.5,速度测试未使用cut-cell；数值直接转录原表
+L14-2-M2070-cpu_speedup,Lo 2014,L14,方腔 Case 2,cpu_speedup,15.44,,x,reported,M2070,1,,Intel Xeon X5670; single CPU core,,30000000,5000,Table 1; printed p.118 / PDF p.5,速度测试未使用cut-cell；数值直接转录原表
+L14-2-K20-runtime,Lo 2014,L14,方腔 Case 2,runtime,1720.7,,s,reported,K20,1,,Intel Xeon X5670; single CPU core,,30000000,5000,Table 1; printed p.118 / PDF p.5,速度测试未使用cut-cell；数值直接转录原表
+L14-2-K20-cpu_speedup,Lo 2014,L14,方腔 Case 2,cpu_speedup,31.59,,x,reported,K20,1,,Intel Xeon X5670; single CPU core,,30000000,5000,Table 1; printed p.118 / PDF p.5,速度测试未使用cut-cell；数值直接转录原表
+L14-OOM,Lo 2014,L14,方腔 Case 2,oom_observed,1,,boolean,reported,GTX590,1,,,,30000000,5000,section 3.1 / Table 1; PDF p.5,设备容量1.5GB不是已用显存；该行无运行时间；正文Kn=0.02与表0.002不一致
+C15-1-cpu_speedup,CHAOS 2015,C15,热浴 · 单球,cpu_speedup,13,,x,reported,Tesla K20,1,,Xeon X5550; serial CPU,,,,III.A.1; PDF p.7,原加速比为约数；表格与正文粒子数存在差异，见报告；未混成单一确定粒子数
+C15-1-strong_speedup,CHAOS 2015,C15,热浴 · 单球,strong_speedup,4.8,,x,reported,Tesla K20,8,1,"same case, 1 K20",,,,III.A.1; PDF p.7,原加速比为约数；表格与正文粒子数存在差异，见报告；未混成单一确定粒子数
+C15-1-strong_efficiency,CHAOS 2015,C15,热浴 · 单球,strong_efficiency,0.6,,fraction,derived,Tesla K20,8,1,"same case, 1 K20",,,,III.A.1; PDF p.7,原加速比为约数；表格与正文粒子数存在差异，见报告；未混成单一确定粒子数
+C15-2-cpu_speedup,CHAOS 2015,C15,热浴 · 球形聚集体,cpu_speedup,11.5,,x,reported,Tesla K20,1,,Xeon X5550; serial CPU,,,,III.A.2; PDF p.8,原加速比为约数；表格与正文粒子数存在差异，见报告；未混成单一确定粒子数
+C15-2-strong_speedup,CHAOS 2015,C15,热浴 · 球形聚集体,strong_speedup,6,,x,reported,Tesla K20,8,1,"same case, 1 K20",,,,III.A.2; PDF p.8,原加速比为约数；表格与正文粒子数存在差异，见报告；未混成单一确定粒子数
+C15-2-strong_efficiency,CHAOS 2015,C15,热浴 · 球形聚集体,strong_efficiency,0.75,,fraction,derived,Tesla K20,8,1,"same case, 1 K20",,,,III.A.2; PDF p.8,原加速比为约数；表格与正文粒子数存在差异，见报告；未混成单一确定粒子数
+C15-3-cpu_speedup,CHAOS 2015,C15,Mach 1.92 · 单球,cpu_speedup,30,,x,reported,Tesla K20,1,,Xeon X5550; serial CPU,,,,III.B.1; PDF p.8,原加速比为约数；表格与正文粒子数存在差异，见报告；未混成单一确定粒子数
+C15-3-strong_speedup,CHAOS 2015,C15,Mach 1.92 · 单球,strong_speedup,3,,x,reported,Tesla K20,8,1,"same case, 1 K20",,,,III.B.1; PDF p.8,原加速比为约数；表格与正文粒子数存在差异，见报告；未混成单一确定粒子数
+C15-3-strong_efficiency,CHAOS 2015,C15,Mach 1.92 · 单球,strong_efficiency,0.375,,fraction,derived,Tesla K20,8,1,"same case, 1 K20",,,,III.B.1; PDF p.8,原加速比为约数；表格与正文粒子数存在差异，见报告；未混成单一确定粒子数
+C15-4-cpu_speedup,CHAOS 2015,C15,Mach 1.92 · 球形聚集体,cpu_speedup,18,,x,reported,Tesla K20,1,,Xeon X5550; serial CPU,,,,III.B.2; PDF p.9,原加速比为约数；表格与正文粒子数存在差异，见报告；未混成单一确定粒子数
+C15-4-strong_speedup,CHAOS 2015,C15,Mach 1.92 · 球形聚集体,strong_speedup,4.5,,x,reported,Tesla K20,8,1,"same case, 1 K20",,,,III.B.2; PDF p.9,原加速比为约数；表格与正文粒子数存在差异，见报告；未混成单一确定粒子数
+C15-4-strong_efficiency,CHAOS 2015,C15,Mach 1.92 · 球形聚集体,strong_efficiency,0.5625,,fraction,derived,Tesla K20,8,1,"same case, 1 K20",,,,III.B.2; PDF p.9,原加速比为约数；表格与正文粒子数存在差异，见报告；未混成单一确定粒子数
+C17-external-initial,CHAOS 2017,C17,外流 Case 4 initial,strong_efficiency,0.55,,fraction,reported,Tesla K20,16,2,2 K20,2123886,100000000,,Table 1; section 3.3 / Fig.14,约数；叶数为平均叶节点数；权重改进使效率增加约10个百分点
+C17-external-optimized,CHAOS 2017,C17,外流 Case 4 optimized,strong_efficiency,0.65,,fraction,reported,Tesla K20,16,2,2 K20,2123886,100000000,,Table 1; section 3.3 / Fig.14,约数；叶数为平均叶节点数；权重改进使效率增加约10个百分点
+C17-internal-strong,CHAOS 2017,C17,碳毡 Case B 强扩展,strong_efficiency,0.86,,fraction,reported,Tesla K20,16,2,2 K20,,21000000,,section 3.3 / Fig.17,粒子数采用该测试段约数；Table 2另列6000万与4870160平均叶，不能拼接
+C17-weak,CHAOS 2017,C17,碳毡弱扩展,weak_efficiency,1.2,,fraction,digitized_approx,Tesla K20,128,8,8 K20; 21.6 million particles,,336300000,,Table 3 / Fig.18,末点效率读图约数；全局几何和叶数固定，不是所有工作严格按卡数增长
+S19-throughput,SPARTA 2019,S19,均匀氩气,throughput,605,,million_particle_steps_per_s,digitized_approx,V100,1,,,3276800,32768000,,Fig.5; PDF p.15,沿用已有数字化CSV；网格数由10粒子每格推算；不是复杂再入流场
+S19-cpu-speedup,SPARTA 2019,S19,均匀氩气,cpu_speedup,4.3214,,x,derived_from_digitized,V100,1,,32-core Haswell node; about 140M particle-steps/s,,32768000,,Fig.5,605/140；CPU是节点，不是单核
+S19-scale,SPARTA 2019,S19,Fig.6 V100强扩展最大卡数,tested_gpu_count,2048,,GPU,figure_label,V100,2048,,,,,,Fig.6 lower-right panel,该最右端曲线标签8B；不将BG/Q的1T粒子标到GPU；未转录全曲线效率
+L22-V100-1-cpu,Li 2022,L22,类X38,cpu_speedup,4.42,,x,reported,V100,1,,section 4.4: Intel Xeon Gold 6244 single core,7000000,140000000,,Fig.9 / section 4.4,规模为约数；V100平台主机不同；沿用正文CPU参考基准
+L22-V100-1-eff,Li 2022,L22,类X38,strong_efficiency,1.0,,fraction,derived,V100,1,1,"same GPU, 1 card",7000000,140000000,,derived from Fig.9,(4.42/4.42)/1；假设各卡数沿用同一CPU基线；Fig.10不作独立证据
+L22-V100-2-cpu,Li 2022,L22,类X38,cpu_speedup,7.89,,x,reported,V100,2,,section 4.4: Intel Xeon Gold 6244 single core,7000000,140000000,,Fig.9 / section 4.4,规模为约数；V100平台主机不同；沿用正文CPU参考基准
+L22-V100-2-eff,Li 2022,L22,类X38,strong_efficiency,0.892534,,fraction,derived,V100,2,1,"same GPU, 1 card",7000000,140000000,,derived from Fig.9,(7.89/4.42)/2；假设各卡数沿用同一CPU基线；Fig.10不作独立证据
+L22-V100-4-cpu,Li 2022,L22,类X38,cpu_speedup,11.95,,x,reported,V100,4,,section 4.4: Intel Xeon Gold 6244 single core,7000000,140000000,,Fig.9 / section 4.4,规模为约数；V100平台主机不同；沿用正文CPU参考基准
+L22-V100-4-eff,Li 2022,L22,类X38,strong_efficiency,0.675905,,fraction,derived,V100,4,1,"same GPU, 1 card",7000000,140000000,,derived from Fig.9,(11.95/4.42)/4；假设各卡数沿用同一CPU基线；Fig.10不作独立证据
+L22-V100-8-cpu,Li 2022,L22,类X38,cpu_speedup,18.9,,x,reported,V100,8,,section 4.4: Intel Xeon Gold 6244 single core,7000000,140000000,,Fig.9 / section 4.4,规模为约数；V100平台主机不同；沿用正文CPU参考基准
+L22-V100-8-eff,Li 2022,L22,类X38,strong_efficiency,0.534502,,fraction,derived,V100,8,1,"same GPU, 1 card",7000000,140000000,,derived from Fig.9,(18.9/4.42)/8；假设各卡数沿用同一CPU基线；Fig.10不作独立证据
+L22-A100-1-cpu,Li 2022,L22,类X38,cpu_speedup,8.45,,x,reported,A100,1,,section 4.4: Intel Xeon Gold 6244 single core,7000000,140000000,,Fig.9 / section 4.4,规模为约数；V100平台主机不同；沿用正文CPU参考基准
+L22-A100-1-eff,Li 2022,L22,类X38,strong_efficiency,1.0,,fraction,derived,A100,1,1,"same GPU, 1 card",7000000,140000000,,derived from Fig.9,(8.45/8.45)/1；假设各卡数沿用同一CPU基线；Fig.10不作独立证据
+L22-A100-2-cpu,Li 2022,L22,类X38,cpu_speedup,16.08,,x,reported,A100,2,,section 4.4: Intel Xeon Gold 6244 single core,7000000,140000000,,Fig.9 / section 4.4,规模为约数；V100平台主机不同；沿用正文CPU参考基准
+L22-A100-2-eff,Li 2022,L22,类X38,strong_efficiency,0.951479,,fraction,derived,A100,2,1,"same GPU, 1 card",7000000,140000000,,derived from Fig.9,(16.08/8.45)/2；假设各卡数沿用同一CPU基线；Fig.10不作独立证据
+L22-A100-4-cpu,Li 2022,L22,类X38,cpu_speedup,21.71,,x,reported,A100,4,,section 4.4: Intel Xeon Gold 6244 single core,7000000,140000000,,Fig.9 / section 4.4,规模为约数；V100平台主机不同；沿用正文CPU参考基准
+L22-A100-4-eff,Li 2022,L22,类X38,strong_efficiency,0.642308,,fraction,derived,A100,4,1,"same GPU, 1 card",7000000,140000000,,derived from Fig.9,(21.71/8.45)/4；假设各卡数沿用同一CPU基线；Fig.10不作独立证据
+L22-A100-8-cpu,Li 2022,L22,类X38,cpu_speedup,32.04,,x,reported,A100,8,,section 4.4: Intel Xeon Gold 6244 single core,7000000,140000000,,Fig.9 / section 4.4,规模为约数；V100平台主机不同；沿用正文CPU参考基准
+L22-A100-8-eff,Li 2022,L22,类X38,strong_efficiency,0.473964,,fraction,derived,A100,8,1,"same GPU, 1 card",7000000,140000000,,derived from Fig.9,(32.04/8.45)/8；假设各卡数沿用同一CPU基线；Fig.10不作独立证据
+P1-weak-normalized_runtime,Comet 2024,P1,二维圆柱 group弱扩展,normalized_runtime,1.17,,ratio,digitized_approx,Polaris (platform),1920,16,16 GPU,250167,,2000,P1 Fig.10 / P2 Fig.14,固定空间网格；未提供逐点最终总粒子数；不以局部每格粒子数估全域
+P1-weak-weak_efficiency,Comet 2024,P1,二维圆柱 group弱扩展,weak_efficiency,0.854701,,fraction,derived_from_digitized,Polaris (platform),1920,16,16 GPU,250167,,2000,P1 Fig.10 / P2 Fig.14,固定空间网格；未提供逐点最终总粒子数；不以局部每格粒子数估全域
+P2-weak-normalized_runtime,Comet 2025,P2,三维Orion group弱扩展,normalized_runtime,1.11,,ratio,digitized_approx,Polaris (platform),1920,64,64 GPU,5366674,,3000,P1 Fig.10 / P2 Fig.14,固定空间网格；未提供逐点最终总粒子数；不以局部每格粒子数估全域
+P2-weak-weak_efficiency,Comet 2025,P2,三维Orion group弱扩展,weak_efficiency,0.900901,,fraction,derived_from_digitized,Polaris (platform),1920,64,64 GPU,5366674,,3000,P1 Fig.10 / P2 Fig.14,固定空间网格；未提供逐点最终总粒子数；不以局部每格粒子数估全域
+P2-二维圆柱-strong_speedup,Comet 2025,P2,二维圆柱强扩展,strong_speedup,10.75,11.0,x,derived_from_digitized,Polaris (platform),64,4,4 GPU; original plot ordinate about 4,250167,500000000,,Fig.15; PDF pp.14-15,原图末点约43-44，除以4；范围是读图分辨率，不是置信区间；二维网格指向前作；步数NR
+P2-二维圆柱-strong_efficiency,Comet 2025,P2,二维圆柱强扩展,strong_efficiency,0.671875,0.6875,fraction,derived_from_digitized,Polaris (platform),64,4,4 GPU; original plot ordinate about 4,250167,500000000,,Fig.15; PDF pp.14-15,原图末点约43-44，除以64；范围是读图分辨率，不是置信区间；二维网格指向前作；步数NR
+P2-三维Orion-strong_speedup,Comet 2025,P2,三维Orion强扩展,strong_speedup,8.25,8.5,x,derived_from_digitized,Polaris (platform),64,4,4 GPU; original plot ordinate about 4,5366674,300000000,,Fig.15; PDF pp.14-15,原图末点约33-34，除以4；范围是读图分辨率，不是置信区间；二维网格指向前作；步数NR
+P2-三维Orion-strong_efficiency,Comet 2025,P2,三维Orion强扩展,strong_efficiency,0.515625,0.53125,fraction,derived_from_digitized,Polaris (platform),64,4,4 GPU; original plot ordinate about 4,5366674,300000000,,Fig.15; PDF pp.14-15,原图末点约33-34，除以64；范围是读图分辨率，不是置信区间；二维网格指向前作；步数NR

@@ -1,0 +1,12 @@
+﻿paper_or_implementation,programming_route,grid_type,movement_thread_object,collision_thread_object,source_location
+Gladkov 2012 [G12],CUDA,结构网格：三维规则 DSMC 网格；另有规则几何检索网格,1 个粒子；运动与简单边界在同一 kernel,1 个 DSMC 单元；线程内循环执行候选碰撞对,正文 §5.5 p.7；§5.9 pp.9–10、Fig.16；网格见 §5.1–5.2
+Goldsworthy 2014 [G14],CUDA + Thrust,自适应笛卡尔树形网格：二维矩形基格递归四分／合并；单元内另划碰撞子单元,本 block 所属单元内的若干粒子；不是始终一线程一粒子,1 个碰撞子单元；外层 1 block／DSMC 单元，文中主要配置 64 threads／block,正文 §2–3 pp.2–4；Fig.2 p.3；网格 §3.1 p.4
+Lo 2014 [L14],CUDA,结构背景网格 + cut-cell：均匀笛卡尔背景，边界单元被固体切割；TAS 子单元用于选对,多个粒子；原文按每线程 Np/Nthread + 1 描述工作量,1 个单元内的全部粒子碰撞；TAS 不等于一个子单元一个 thread,正文 §2.2 p.2；网格 §2.3 pp.2–3、Fig.2 p.4
+CHAOS 2015 [C15],MPI + CUDA + Thrust,八叉树自适应笛卡尔划分，树形网格单列；Morton 线性叶数组，不是三角形／四面体体网格,运动／气固检测按粒子分配；定位明确 1 thread／粒子,1 个叶节点；在线程内处理该叶粒子对,正文 §II.A–C pp.3–5；§II.E–F p.6
+CHAOS 2017 [C17],MPI + CUDA + Thrust,八叉树森林自适应笛卡尔划分；实际叶节点为碰撞单元,1 个粒子；附录 A 代码按 tid 访问粒子,1 个实际叶节点；处理该叶节点内碰撞,§2.3 p.5、Algorithm 1 p.6；§2.4 p.7；Appendix A p.16
+CHAOS PIC–DSMC 2018 [C18],MPI + CUDA + cuBLAS,两套独立八叉树森林：C-FOT 按碰撞平均自由程，E-FOT 按德拜长度且加 2:1 约束,明确 1 thread／带电粒子做定位；位置／速度用 leapfrog 推进，但推进 kernel 的逐 thread 配置 NR,DSMC 基于 C-FOT、引用前作；本文未重新展开碰撞 thread 映射；本文羽流结果为无碰撞 PIC,§2.1–2.2 pp.3–5；§2.4.1 p.7；§2.4.2 p.9；结果范围见 p.3
+SPARTA 2019 [S19],MPI + Kokkos；GPU 用 CUDA 后端,分层自适应笛卡尔网格；各层规则子网格，细分数可配置，不限于八叉树,1 个粒子；论文明确说明,1 个网格单元；论文明确说明,网格 §2 pp.3–4；线程 §2.8 pp.13–14
+Li 2022：GPU 路线 [L22],MPI + OpenACC,非结构网格；具体四面体／六面体／混合单元 NR,正文提出 1 thread／分子 的粒子级并行；未给 gang／worker／vector 或 kernel 配置,同段涉及运动和碰撞，但未展开碰撞按粒子、单元还是粒子对调度；只说明私有变量／归约,§3.2.3 pp.3–4；不能把概括性一句当成完整碰撞 kernel 代码
+Li 2022：CPU 路线 [L22],MPI + OpenMP,与 GPU 路线同为非结构网格,CPU OpenMP 线程分担并行循环；精确迭代对象／每线程任务数 NR,精确映射 NR；已说明线程私有数组和归约,§2.2.2 p.3；不是 GPU kernel 线程，不与 CUDA thread 等同
+Comet 2024 [P1],MPI + Kokkos + Omega_h + PUMIPic,非结构三角形网格（二维）；粒子用 SCS 等独立结构组织,每个逻辑迭代对应 1 个粒子槽位 pid，mask 为真才计算；正文说明不同粒子可由不同 GPU thread 处理,每个逻辑迭代对应 1 个三角单元 ent；内部 for 顺序处理候选粒子对；不同单元可由不同 GPU thread 处理,Listing 1 pp.3–4；Listing 2 pp.6–7；已有代码节选已核查
+Comet-3D 2025 [P2],延续 MPI + Kokkos + Omega_h + PUMIPic,非结构四面体网格（三维），同时保留二维三角形算例,延续前作框架；本文未重新给出逐 thread 的移动代码／配置,本文有非弹性碰撞 profiling，但未重新给出逐 thread 映射；2024 弹性 Listing 不能代表 2025 全部模型,网格 p.1、§II pp.2–4；性能 §IV.C pp.15–17；线程证据须回溯前作

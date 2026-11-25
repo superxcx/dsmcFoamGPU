@@ -1,0 +1,113 @@
+{
+  "doi": "10.1016/j.compfluid.2017.02.020",
+  "method": "Cropped from user-supplied PDF; charts and original captions preserved; rendered at 216 dpi.",
+  "figures": [
+    {
+      "file": "paper_fig02_unbalanced_tree.png",
+      "figure": "Figure 2",
+      "pdf_page": 3,
+      "printed_page": 72,
+      "clip_pdf_points": [
+        94,
+        227,
+        492,
+        398
+      ],
+      "width": 1194,
+      "height": 513
+    },
+    {
+      "file": "paper_fig03_leaf_partition.png",
+      "figure": "Figure 3",
+      "pdf_page": 5,
+      "printed_page": 74,
+      "clip_pdf_points": [
+        60,
+        54,
+        526,
+        254
+      ],
+      "width": 1398,
+      "height": 600
+    },
+    {
+      "file": "paper_fig14_strong_scaling_external.png",
+      "figure": "Figure 14",
+      "pdf_page": 13,
+      "printed_page": 82,
+      "clip_pdf_points": [
+        305,
+        216,
+        554,
+        447
+      ],
+      "width": 747,
+      "height": 693
+    },
+    {
+      "file": "paper_fig15_load_before.png",
+      "figure": "Figure 15",
+      "pdf_page": 14,
+      "printed_page": 83,
+      "clip_pdf_points": [
+        114,
+        53,
+        492,
+        188
+      ],
+      "width": 1134,
+      "height": 405
+    },
+    {
+      "file": "paper_fig16_load_after.png",
+      "figure": "Figure 16",
+      "pdf_page": 14,
+      "printed_page": 83,
+      "clip_pdf_points": [
+        308,
+        192,
+        569,
+        338
+      ],
+      "width": 783,
+      "height": 438
+    },
+    {
+      "file": "paper_fig17_strong_scaling_felt.png",
+      "figure": "Figure 17",
+      "pdf_page": 14,
+      "printed_page": 83,
+      "clip_pdf_points": [
+        315,
+        340,
+        560,
+        570
+      ],
+      "width": 735,
+      "height": 690
+    },
+    {
+      "file": "paper_fig18_weak_scaling.png",
+      "figure": "Figure 18",
+      "pdf_page": 15,
+      "printed_page": 84,
+      "clip_pdf_points": [
+        30,
+        188,
+        291,
+        390
+      ],
+      "width": 783,
+      "height": 606
+    }
+  ],
+  "original_teaching_diagram": {
+    "files": [
+      "overall_workflow.png",
+      "overall_workflow.svg",
+      "overall_workflow.mmd"
+    ],
+    "description": "Original teaching flowchart organized from paper sections 2 and 3.2. Conceptual dependencies, not a literal source-code call trace.",
+    "renderer": "Mermaid 10.9.3, Chromium"
+  }
+}
